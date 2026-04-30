@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+slack_bot_old.py
+
+# Environment variables (secrets)
+.env
+
+# Node / React
+node_modules/
+build/
+dist/
+
+# Mac / system files
+.DS_Store
+
+# Logs
+*.log
+general.MD
